@@ -6,9 +6,9 @@ This page lists a beginners "how to" for the first steps necessary to configure 
 
 Locult automatically shows the current URI for the API of Microsoft Translator. But it is also necessary to enter  a user and password.
 
-A new account can be created free of charge as described here: [url:http://www.microsoft.com/en-us/translator/getstarted.aspx]
+A new account can be created free of charge as described here: http://www.microsoft.com/en-us/translator/getstarted.aspx
 
-[image:Locult_MS_Translator_Settings.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/GettingStarted/Locult_MS_Translator_Settings.png?raw=true"/>
 
 * Obtain and enter a user token into the *user* and *password* section in the dialog shown above
 * Click *Settings* to close this dialog and create a new *Locult Solution* via the *Getting Started* page
