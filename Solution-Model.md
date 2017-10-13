@@ -6,3 +6,5 @@ Activities in Locult are supported with a similar Solution/Project approach as i
 The above model shows that a solution can contain a number of projects and each Project in turn is composed of a source file and a list of target files. This simple approach enables users to organize a translation process in which more than 1 file can be translated into multiple languages.
 
 The model implements and interface that supports a visitor pattern. This visitor pattern can be used for common conversion tasks, such as, persistence to XML or conversion of the model into a viewmodel.
+
+[[Technical Documentation|Technical Documentation]]
