@@ -13,33 +13,35 @@ A new account can be created free of charge as described here: http://www.micros
 * Obtain and enter a user token into the *user* and *password* section in the dialog shown above
 * Click *Settings* to close this dialog and create a new *Locult Solution* via the *Getting Started* page
 
-[image:GettingStarted_NewSolution.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/GettingStarted_NewSolution.png/?raw=true"/>
 
 The settings shown in the *New Solution* dialog shown above are just default values. You can go through them from to to bottom to adjust everything as you need it.
 
-* Name your solution, for example *Edi*, if you were to localize files for a project called Edi [url:http://edi.codeplex.com/]
+* Name your solution, for example *Edi*, if you were to localize files for a project called Edi
+https://github.com/Dirkster99/edi
+
 * Point the *Directory* in the *SOLUTION* section to a dedicated Locult folder
 
 * Point the *String.resx* entry in the *PROJECT* section to an existing file that you want to translate
 
 * Remove all entries in the *TARGET FILES* section and add at least 1 entry pointing to a file in the same folder as the file in the *PROJECT* section but using a different suffix to indicate your target language for translation (e.g.: *.de-DE.resx* indicates translation to German)
 
-[image:Step2_NewSolution.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step2_NewSolution.png/?raw=true"/>
 
 * Click the *New...* button to create the new Locult solutiion
 ----
 
-[image:Step3.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step3.png/?raw=true"/>
 
 * The program shows by default the *Project* page of the solution if the source RESX file exists but the target RESX file does not exist, yet.
 ----
 
-[image:Step4.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step4.png/?raw=true"/>
 
 * Click the target RESX file in the left treeview. Select entries in the Main Grid View and click the Translate button.
 ----
 
-[image:Step5.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step5.png/?raw=true"/>
 
 * The application should now show a progress indicator and retrieve strings for the target language in this example German).
 
@@ -47,10 +49,10 @@ The settings shown in the *New Solution* dialog shown above are just default val
 
 You can edit a string translation by selecting an entry in the list and pressing the F2 key on the keyboard
 
-[image:Step6.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step6.png/?raw=true"/>
 
-[image:Step6_1.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step6_1.png/?raw=true"/>
 
-[image:Step6_2.png]
+<img src="https://github.com/Dirkster99/Docu/blob/master/Locult/Step6_2.png/?raw=true"/>
 
 * Click the *Save* button and the 'Save Solution' button to save your changes.
